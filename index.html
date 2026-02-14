@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Only For My Princess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <div class="login-box" id="loginBox">
+        <h2>Enter The Secret Code</h2>
+        <input type="password" id="codeInput" placeholder="Secret Code">
+        <button onclick="checkCode()">Unlock</button>
+    </div>
+
+    <div class="main-content hidden" id="mainContent">
+        <h1 id="typedText"></h1>
+
+        <button onclick="playMusic()">Play Music</button>
+        <button onclick="surprise()">Surprise</button>
+
+        <p id="surpriseText"></p>
+    </div>
+
+    <div id="bottomText">You Are Perfect My Angel!❤❤❤❤</div>
+    <audio id="bgMusic" src="music.mp3"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

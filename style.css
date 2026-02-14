@@ -1,0 +1,106 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle, #1a1a2e, #16213e);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hidden{
+    display: none;
+}
+
+.login-box{
+    margin-top: 150px;
+}
+
+input{
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin: 10px;
+}
+
+button{
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background: #ff4e88;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+.heart{
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes float{
+    0% { transform: translateY(0); opacity: 1;}
+    100% { transform: translateY(-800px); opacity: 0;}
+}
+
+
+#bottomText{
+    position: fixed;
+    bottom: 20px;
+    padding-bottom: 50px;
+    width: 100%;
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    color: #ff4e88;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 2s ease forwards;
+}
+
+@keyframes fadeUp{
+    0%{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100%{
+        opacity: 1;
+        transorm: translateY(0);
+    }
+}
+
+
+#bottomText{
+    animation: fadeUp 2s ease forwards, pulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes pulse{
+    0%{text-shadow: 2px 2px 8px rgba(0,0,0,0.5); color: #ff2222}
+    50%{text-shadow: 4px 4px 12px rgba(0,0,0,0.7); color: #ff6666}
+    100%{text-shadow: 2px 2px 8px rgba(0,0,0,0.5); color: #ff2222}
+}
+
+@keyframes fadeIn{
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut{
+    0% { opacity: 1; transform: translateY(0px); }
+    100% { opacity: 0; transform: translateY(-10); }
+}
+
+.fade-in{
+    animation: fadeIn 0.6s ease forwards;
+}
+
+.fade-out{
+    animation: fadeOut 0.6s ease forwards;
+}
